@@ -1,0 +1,1 @@
+root ::= "hello" [ \t]* ("world" | [a-z]+)?

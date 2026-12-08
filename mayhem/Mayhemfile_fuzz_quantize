@@ -1,0 +1,9 @@
+project: savantenvs/whisper.cpp
+target: fuzz_quantize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_quantize/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_quantize
+    libfuzzer: true
+    timeout: 20

@@ -1,0 +1,9 @@
+project: savantenvs/whisper.cpp
+target: fuzz_parakeet_full
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_parakeet_full/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_parakeet_full
+    libfuzzer: true
+    timeout: 30

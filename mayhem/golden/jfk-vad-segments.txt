@@ -1,0 +1,5 @@
+Detected 4 speech segments:
+Speech segment 0: start = 32.00, end = 227.00
+Speech segment 1: start = 327.00, end = 441.00
+Speech segment 2: start = 538.00, end = 768.00
+Speech segment 3: start = 816.00, end = 1062.00
